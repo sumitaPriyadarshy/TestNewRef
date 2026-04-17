@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="svc_type">referenceData</value>
+  <value name="svc_subtype">default</value>
+  <value name="svc_sigtype">unknown</value>
+  <record name="svc_sig" javaclass="com.wm.util.Values">
+    <record name="sig_in" javaclass="com.wm.util.Values">
+      <value name="node_type">record</value>
+      <value name="node_subtype">unknown</value>
+      <value name="node_nsName">pub.referenceData.docTypes:matchCriteria</value>
+      <value name="node_pkg">WmPublic</value>
+      <value name="node_comment"></value>
+      <value name="is_public">false</value>
+      <value name="field_type">record</value>
+      <value name="field_dim">0</value>
+      <value name="wrapper_type">IData</value>
+      <value name="nillable">true</value>
+      <value name="form_qualified">false</value>
+      <value name="is_global">false</value>
+      <array name="rec_fields" type="record" depth="1">
+        <record javaclass="com.wm.util.Values">
+          <value name="node_type">record</value>
+          <value name="node_subtype">unknown</value>
+          <value name="node_comment"></value>
+          <record name="node_hints" javaclass="com.wm.util.Values">
+            <value name="field_largerEditor">false</value>
+            <value name="field_password">false</value>
+          </record>
+          <value name="is_public">false</value>
+          <value name="field_name">matchCriteria</value>
+          <value name="field_type">record</value>
+          <value name="field_dim">1</value>
+          <value name="wrapper_type">IData</value>
+          <value name="nillable">true</value>
+          <value name="form_qualified">false</value>
+          <value name="is_global">false</value>
+          <value name="is_soap_array_encoding_used">false</value>
+          <array name="rec_fields" type="record" depth="1">
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">unknown</value>
+              <value name="node_subtype">unknown</value>
+              <value name="node_comment"></value>
+              <record name="node_hints" javaclass="com.wm.util.Values">
+                <value name="field_usereditable">false</value>
+                <value name="field_largerEditor">false</value>
+                <value name="field_password">false</value>
+              </record>
+              <value name="is_public">false</value>
+              <value name="field_name">path</value>
+              <value name="field_type">string</value>
+              <value name="field_dim">0</value>
+              <array name="field_options" type="value" depth="1">
+                <value>name</value>
+                <value>alpha-2</value>
+                <value>alpha-3</value>
+                <value>country-code</value>
+              </array>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+            </record>
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">unknown</value>
+              <value name="node_subtype">unknown</value>
+              <value name="node_comment"></value>
+              <record name="node_hints" javaclass="com.wm.util.Values">
+                <value name="field_usereditable">false</value>
+                <value name="field_largerEditor">false</value>
+                <value name="field_password">false</value>
+              </record>
+              <value name="is_public">false</value>
+              <value name="field_name">compareValueAs</value>
+              <value name="field_type">string</value>
+              <value name="field_dim">0</value>
+              <value name="field_opt">true</value>
+              <array name="field_options" type="value" depth="1">
+                <value>string</value>
+                <value>numeric</value>
+                <value>date</value>
+              </array>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+            </record>
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">unknown</value>
+              <value name="node_subtype">unknown</value>
+              <value name="node_comment"></value>
+              <record name="node_hints" javaclass="com.wm.util.Values">
+                <value name="field_usereditable">true</value>
+                <value name="field_largerEditor">false</value>
+                <value name="field_password">false</value>
+              </record>
+              <value name="is_public">false</value>
+              <value name="field_name">datePattern</value>
+              <value name="field_type">string</value>
+              <value name="field_dim">0</value>
+              <value name="field_opt">true</value>
+              <array name="field_options" type="value" depth="1">
+              </array>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+            </record>
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">record</value>
+              <value name="node_subtype">unknown</value>
+              <value name="node_comment"></value>
+              <record name="node_hints" javaclass="com.wm.util.Values">
+                <value name="field_largerEditor">false</value>
+                <value name="field_password">false</value>
+              </record>
+              <value name="is_public">false</value>
+              <value name="field_name">joins</value>
+              <value name="field_type">record</value>
+              <value name="field_dim">1</value>
+              <value name="wrapper_type">IData</value>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+              <value name="is_soap_array_encoding_used">false</value>
+              <array name="rec_fields" type="record" depth="1">
+                <record javaclass="com.wm.util.Values">
+                  <value name="node_type">unknown</value>
+                  <value name="node_subtype">unknown</value>
+                  <value name="node_comment"></value>
+                  <record name="node_hints" javaclass="com.wm.util.Values">
+                    <value name="field_usereditable">false</value>
+                    <value name="field_largerEditor">false</value>
+                    <value name="field_password">false</value>
+                  </record>
+                  <value name="is_public">false</value>
+                  <value name="field_name">operator</value>
+                  <value name="field_type">string</value>
+                  <value name="field_dim">0</value>
+                  <array name="field_options" type="value" depth="1">
+                    <value>equals</value>
+                    <value>doesNotEqual</value>
+                    <value>greaterThan</value>
+                    <value>greaterThanOrEqual</value>
+                    <value>lessThan</value>
+                    <value>lessThanOrEqual</value>
+                    <value>equalsIgnoreCase</value>
+                    <value>contains</value>
+                    <value>doesNotContain</value>
+                    <value>beginsWith</value>
+                    <value>doesNotBeginWith</value>
+                    <value>endsWith</value>
+                    <value>doesNotEndWith</value>
+                  </array>
+                  <value name="nillable">true</value>
+                  <value name="form_qualified">false</value>
+                  <value name="is_global">false</value>
+                </record>
+                <record javaclass="com.wm.util.Values">
+                  <value name="node_type">unknown</value>
+                  <value name="node_subtype">unknown</value>
+                  <value name="node_comment"></value>
+                  <record name="node_hints" javaclass="com.wm.util.Values">
+                    <value name="field_usereditable">true</value>
+                    <value name="field_largerEditor">false</value>
+                    <value name="field_password">false</value>
+                  </record>
+                  <value name="is_public">false</value>
+                  <value name="field_name">value</value>
+                  <value name="field_type">string</value>
+                  <value name="field_dim">0</value>
+                  <array name="field_options" type="value" depth="1">
+                  </array>
+                  <value name="nillable">true</value>
+                  <value name="form_qualified">false</value>
+                  <value name="is_global">false</value>
+                </record>
+                <record javaclass="com.wm.util.Values">
+                  <value name="node_type">unknown</value>
+                  <value name="node_subtype">unknown</value>
+                  <value name="node_comment"></value>
+                  <record name="node_hints" javaclass="com.wm.util.Values">
+                    <value name="field_usereditable">false</value>
+                    <value name="field_largerEditor">false</value>
+                    <value name="field_password">false</value>
+                  </record>
+                  <value name="is_public">false</value>
+                  <value name="field_name">joinType</value>
+                  <value name="field_type">string</value>
+                  <value name="field_dim">0</value>
+                  <value name="field_opt">true</value>
+                  <array name="field_options" type="value" depth="1">
+                    <value>and</value>
+                    <value>or</value>
+                  </array>
+                  <value name="nillable">true</value>
+                  <value name="form_qualified">false</value>
+                  <value name="is_global">false</value>
+                </record>
+              </array>
+              <value name="modifiable">true</value>
+            </record>
+          </array>
+          <value name="modifiable">true</value>
+        </record>
+      </array>
+      <value name="modifiable">true</value>
+    </record>
+    <record name="sig_out" javaclass="com.wm.util.Values">
+      <value name="node_type">record</value>
+      <value name="node_subtype">unknown</value>
+      <value name="is_public">false</value>
+      <value name="field_type">record</value>
+      <value name="field_dim">0</value>
+      <value name="nillable">true</value>
+      <value name="form_qualified">false</value>
+      <value name="is_global">false</value>
+      <array name="rec_fields" type="record" depth="1">
+        <record javaclass="com.wm.util.Values">
+          <value name="node_type">record</value>
+          <value name="node_subtype">unknown</value>
+          <value name="is_public">false</value>
+          <value name="field_name">countryData</value>
+          <value name="field_type">record</value>
+          <value name="field_dim">1</value>
+          <value name="nillable">true</value>
+          <value name="form_qualified">false</value>
+          <value name="is_global">false</value>
+          <value name="is_soap_array_encoding_used">false</value>
+          <array name="rec_fields" type="record" depth="1">
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">unknown</value>
+              <value name="node_subtype">unknown</value>
+              <value name="is_public">false</value>
+              <value name="field_name">name</value>
+              <value name="field_type">string</value>
+              <value name="field_dim">0</value>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+            </record>
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">unknown</value>
+              <value name="node_subtype">unknown</value>
+              <value name="is_public">false</value>
+              <value name="field_name">alpha-2</value>
+              <value name="field_type">string</value>
+              <value name="field_dim">0</value>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+            </record>
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">unknown</value>
+              <value name="node_subtype">unknown</value>
+              <value name="is_public">false</value>
+              <value name="field_name">alpha-3</value>
+              <value name="field_type">string</value>
+              <value name="field_dim">0</value>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+            </record>
+            <record javaclass="com.wm.util.Values">
+              <value name="node_type">unknown</value>
+              <value name="node_subtype">unknown</value>
+              <value name="is_public">false</value>
+              <value name="field_name">country-code</value>
+              <value name="field_type">string</value>
+              <value name="field_dim">0</value>
+              <value name="nillable">true</value>
+              <value name="form_qualified">false</value>
+              <value name="is_global">false</value>
+            </record>
+          </array>
+          <value name="modifiable">true</value>
+        </record>
+      </array>
+      <value name="modifiable">true</value>
+    </record>
+  </record>
+  <value name="stateless">yes</value>
+  <value name="caching">no</value>
+  <value name="prefetch">no</value>
+  <value name="cache_ttl">15</value>
+  <value name="prefetch_level">1</value>
+  <value name="audit_level">off</value>
+  <value name="check_internal_acls">no</value>
+  <value name="icontext_policy">$null</value>
+  <value name="system_service">no</value>
+  <value name="retry_max">0</value>
+  <value name="retry_interval">0</value>
+  <value name="svc_in_validator_options">none</value>
+  <value name="svc_out_validator_options">none</value>
+  <value name="auditoption">0</value>
+  <null name="auditfields_input"/>
+  <null name="auditfields_output"/>
+  <record name="auditsettings" javaclass="com.wm.util.Values">
+    <value name="document_data">0</value>
+    <value name="startExecution">false</value>
+    <value name="stopExecution">false</value>
+    <value name="onError">true</value>
+  </record>
+  <record name="circuitbreakersettings" javaclass="com.wm.util.Values">
+    <value name="enabled">false</value>
+    <value name="failureEvent">1</value>
+    <value name="timeoutPeriod">60</value>
+    <value name="failureThreshold">5</value>
+    <value name="failurePeriod">60</value>
+    <value name="openAction">1</value>
+    <value name="serviceToInvoke"></value>
+    <value name="resetPeriod">300</value>
+    <value name="cancelThreadOnTimeout">false</value>
+  </record>
+  <record name="concurrentrequestlimitsettings" javaclass="com.wm.util.Values">
+    <value name="maxConcurrentRequests">20</value>
+    <value name="concurrentRequestLimitEnabled">false</value>
+  </record>
+  <array name="allowedHTTPMethods" type="value" depth="1">
+    <value>TRACE</value>
+    <value>HEAD</value>
+    <value>DELETE</value>
+    <value>POST</value>
+    <value>GET</value>
+    <value>OPTIONS</value>
+    <value>PUT</value>
+    <value>PATCH</value>
+  </array>
+  <value name="pipeline_option">1</value>
+  <null name="originURI"/>
+  <value name="modifiable">true</value>
+  <value name="is_public">true</value>
+  <value name="is_visible">true</value>
+  <record name="$REFERENCE_DATA$" javaclass="com.wm.util.Values">
+    <value name="name">countryData</value>
+    <value name="packageName">TestNewRef</value>
+    <value name="descriptorName">refdatas:countryData</value>
+    <byte name="sourceBytes">
+bmFtZSxhbHBoYS0yLGFscGhhLTMsY291bnRyeS1jb2RlDQpBZmdoYW5pc3RhbixBRixBRkcsNA0Kw4VsYW5kIElzbGFuZHMsQVgsQUxBLDI0OA0KQWxiYW5pYSxBTCxBTEIsOA0KQWxnZXJpYSxEWixEWkEsMTINCkFtZXJpY2FuIFNhbW9hLEFTLEFTTSwxNg0KQW5kb3JyYSxBRCxBTkQsMjANCkFuZ29sYSxBTyxBR08sMjQNCkFuZ3VpbGxhLEFJLEFJQSw2NjANCkFudGFyY3RpY2EsQVEsQVRBLDEwDQpBbnRpZ3VhIGFuZCBCYXJidWRhLEFHLEFURywyOA0KQXJnZW50aW5hLEFSLEFSRywzMg0KQXJtZW5pYSxBTSxBUk0sNTENCkFydWJhLEFXLEFCVyw1MzMNCkF1c3RyYWxpYSxBVSxBVVMsMzYNCkF1c3RyaWEsQVQsQVVULDQwDQpBemVyYmFpamFuLEFaLEFaRSwzMQ0KQmFoYW1hcyxCUyxCSFMsNDQNCkJhaHJhaW4sQkgsQkhSLDQ4DQpCYW5nbGFkZXNoLEJELEJHRCw1MA0KQmFyYmFkb3MsQkIsQlJCLDUyDQpCZWxhcnVzLEJZLEJMUiwxMTINCkJlbGdpdW0sQkUsQkVMLDU2DQpCZWxpemUsQlosQkxaLDg0DQpCZW5pbixCSixCRU4sMjA0DQpCZXJtdWRhLEJNLEJNVSw2MA0KQmh1dGFuLEJULEJUTiw2NA0KQm9saXZpYSAoUGx1cmluYXRpb25hbCBTdGF0ZSBvZiksQk8sQk9MLDY4DQoiQm9uYWlyZSwgU2ludCBFdXN0YXRpdXMgYW5kIFNhYmEiLEJRLEJFUyw1MzUNCkJvc25pYSBhbmQgSGVyemVnb3ZpbmEsQkEsQklILDcwDQpCb3Rzd2FuYSxCVyxCV0EsNzINCkJvdXZldCBJc2xhbmQsQlYsQlZULDc0DQpCcmF6aWwsQlIsQlJBLDc2DQpCcml0aXNoIEluZGlhbiBPY2VhbiBUZXJyaXRvcnksSU8sSU9ULDg2DQpCcnVuZWkgRGFydXNzYWxhbSxCTixCUk4sOTYNCkJ1bGdhcmlhLEJHLEJHUiwxMDANCkJ1cmtpbmEgRmFzbyxCRixCRkEsODU0DQpCdXJ1bmRpLEJJLEJESSwxMDgNCkNhYm8gVmVyZGUsQ1YsQ1BWLDEzMg0KQ2FtYm9kaWEsS0gsS0hNLDExNg0KQ2FtZXJvb24sQ00sQ01SLDEyMA0KQ2FuYWRhLENBLENBTiwxMjQNCkNheW1hbiBJc2xhbmRzLEtZLENZTSwxMzYNCkNlbnRyYWwgQWZyaWNhbiBSZXB1YmxpYyxDRixDQUYsMTQwDQpDaGFkLFRELFRDRCwxNDgNCkNoaWxlLENMLENITCwxNTINCkNoaW5hLENOLENITiwxNTYNCkNocmlzdG1hcyBJc2xhbmQsQ1gsQ1hSLDE2Mg0KQ29jb3MgKEtlZWxpbmcpIElzbGFuZHMsQ0MsQ0NLLDE2Ng0KQ29sb21iaWEsQ08sQ09MLDE3MA0KQ29tb3JvcyxLTSxDT00sMTc0DQpDb25nbyxDRyxDT0csMTc4DQoiQ29uZ28sIERlbW9jcmF0aWMgUmVwdWJsaWMgb2YgdGhlIixDRCxDT0QsMTgwDQpDb29rIElzbGFuZHMsQ0ssQ09LLDE4NA0KQ29zdGEgUmljYSxDUixDUkksMTg4DQpDw7R0ZSBkJ0l2b2lyZSxDSSxDSVYsMzg0DQpDcm9hdGlhLEhSLEhSViwxOTENCkN1YmEsQ1UsQ1VCLDE5Mg0KQ3VyYcOnYW8sQ1csQ1VXLDUzMQ0KQ3lwcnVzLENZLENZUCwxOTYNCkN6ZWNoaWEsQ1osQ1pFLDIwMw0KRGVubWFyayxESyxETkssMjA4DQpEamlib3V0aSxESixESkksMjYyDQpEb21pbmljYSxETSxETUEsMjEyDQpEb21pbmljYW4gUmVwdWJsaWMsRE8sRE9NLDIxNA0KRWN1YWRvcixFQyxFQ1UsMjE4DQpFZ3lwdCxFRyxFR1ksODE4DQpFbCBTYWx2YWRvcixTVixTTFYsMjIyDQpFcXVhdG9yaWFsIEd1aW5lYSxHUSxHTlEsMjI2DQpFcml0cmVhLEVSLEVSSSwyMzINCkVzdG9uaWEsRUUsRVNULDIzMw0KRXN3YXRpbmksU1osU1daLDc0OA0KRXRoaW9waWEsRVQsRVRILDIzMQ0KRmFsa2xhbmQgSXNsYW5kcyAoTWFsdmluYXMpLEZLLEZMSywyMzgNCkZhcm9lIElzbGFuZHMsRk8sRlJPLDIzNA0KRmlqaSxGSixGSkksMjQyDQpGaW5sYW5kLEZJLEZJTiwyNDYNCkZyYW5jZSxGUixGUkEsMjUwDQpGcmVuY2ggR3VpYW5hLEdGLEdVRiwyNTQNCkZyZW5jaCBQb2x5bmVzaWEsUEYsUFlGLDI1OA0KRnJlbmNoIFNvdXRoZXJuIFRlcnJpdG9yaWVzLFRGLEFURiwyNjANCkdhYm9uLEdBLEdBQiwyNjYNCkdhbWJpYSxHTSxHTUIsMjcwDQpHZW9yZ2lhLEdFLEdFTywyNjgNCkdlcm1hbnksREUsREVVLDI3Ng0KR2hhbmEsR0gsR0hBLDI4OA0KR2licmFsdGFyLEdJLEdJQiwyOTINCkdyZWVjZSxHUixHUkMsMzAwDQpHcmVlbmxhbmQsR0wsR1JMLDMwNA0KR3JlbmFkYSxHRCxHUkQsMzA4DQpHdWFkZWxvdXBlLEdQLEdMUCwzMTINCkd1YW0sR1UsR1VNLDMxNg0KR3VhdGVtYWxhLEdULEdUTSwzMjANCkd1ZXJuc2V5LEdHLEdHWSw4MzENCkd1aW5lYSxHTixHSU4sMzI0DQpHdWluZWEtQmlzc2F1LEdXLEdOQiw2MjQNCkd1eWFuYSxHWSxHVVksMzI4DQpIYWl0aSxIVCxIVEksMzMyDQpIZWFyZCBJc2xhbmQgYW5kIE1jRG9uYWxkIElzbGFuZHMsSE0sSE1ELDMzNA0KSG9seSBTZWUsVkEsVkFULDMzNg0KSG9uZHVyYXMsSE4sSE5ELDM0MA0KSG9uZyBLb25nLEhLLEhLRywzNDQNCkh1bmdhcnksSFUsSFVOLDM0OA0KSWNlbGFuZCxJUyxJU0wsMzUyDQpJbmRpYSxJTixJTkQsMzU2DQpJbmRvbmVzaWEsSUQsSUROLDM2MA0KSXJhbiAoSXNsYW1pYyBSZXB1YmxpYyBvZiksSVIsSVJOLDM2NA0KSXJhcSxJUSxJUlEsMzY4DQpJcmVsYW5kLElFLElSTCwzNzINCklzbGUgb2YgTWFuLElNLElNTiw4MzMNCklzcmFlbCxJTCxJU1IsMzc2DQpJdGFseSxJVCxJVEEsMzgwDQpKYW1haWNhLEpNLEpBTSwzODgNCkphcGFuLEpQLEpQTiwzOTINCkplcnNleSxKRSxKRVksODMyDQpKb3JkYW4sSk8sSk9SLDQwMA0KS2F6YWtoc3RhbixLWixLQVosMzk4DQpLZW55YSxLRSxLRU4sNDA0DQpLaXJpYmF0aSxLSSxLSVIsMjk2DQpLb3JlYSAoRGVtb2NyYXRpYyBQZW9wbGUncyBSZXB1YmxpYyBvZiksS1AsUFJLLDQwOA0KIktvcmVhLCBSZXB1YmxpYyBvZiIsS1IsS09SLDQxMA0KS3V3YWl0LEtXLEtXVCw0MTQNCkt5cmd5enN0YW4sS0csS0daLDQxNw0KTGFvIFBlb3BsZSdzIERlbW9jcmF0aWMgUmVwdWJsaWMsTEEsTEFPLDQxOA0KTGF0dmlhLExWLExWQSw0MjgNCkxlYmFub24sTEIsTEJOLDQyMg0KTGVzb3RobyxMUyxMU08sNDI2DQpMaWJlcmlhLExSLExCUiw0MzANCkxpYnlhLExZLExCWSw0MzQNCkxpZWNodGVuc3RlaW4sTEksTElFLDQzOA0KTGl0aHVhbmlhLExULExUVSw0NDANCkx1eGVtYm91cmcsTFUsTFVYLDQ0Mg0KTWFjYW8sTU8sTUFDLDQ0Ng0KTWFkYWdhc2NhcixNRyxNREcsNDUwDQpNYWxhd2ksTVcsTVdJLDQ1NA0KTWFsYXlzaWEsTVksTVlTLDQ1OA0KTWFsZGl2ZXMsTVYsTURWLDQ2Mg0KTWFsaSxNTCxNTEksNDY2DQpNYWx0YSxNVCxNTFQsNDcwDQpNYXJzaGFsbCBJc2xhbmRzLE1ILE1ITCw1ODQNCk1hcnRpbmlxdWUsTVEsTVRRLDQ3NA0KTWF1cml0YW5pYSxNUixNUlQsNDc4DQpNYXVyaXRpdXMsTVUsTVVTLDQ4MA0KTWF5b3R0ZSxZVCxNWVQsMTc1DQpNZXhpY28sTVgsTUVYLDQ4NA0KTWljcm9uZXNpYSAoRmVkZXJhdGVkIFN0YXRlcyBvZiksRk0sRlNNLDU4Mw0KIk1vbGRvdmEsIFJlcHVibGljIG9mIixNRCxNREEsNDk4DQpNb25hY28sTUMsTUNPLDQ5Mg0KTW9uZ29saWEsTU4sTU5HLDQ5Ng0KTW9udGVuZWdybyxNRSxNTkUsNDk5DQpNb250c2VycmF0LE1TLE1TUiw1MDANCk1vcm9jY28sTUEsTUFSLDUwNA0KTW96YW1iaXF1ZSxNWixNT1osNTA4DQpNeWFubWFyLE1NLE1NUiwxMDQNCk5hbWliaWEsTkEsTkFNLDUxNg0KTmF1cnUsTlIsTlJVLDUyMA0KTmVwYWwsTlAsTlBMLDUyNA0KTmV0aGVybGFuZHMsTkwsTkxELDUyOA0KTmV3IENhbGVkb25pYSxOQyxOQ0wsNTQwDQpOZXcgWmVhbGFuZCxOWixOWkwsNTU0DQpOaWNhcmFndWEsTkksTklDLDU1OA0KTmlnZXIsTkUsTkVSLDU2Mg0KTmlnZXJpYSxORyxOR0EsNTY2DQpOaXVlLE5VLE5JVSw1NzANCk5vcmZvbGsgSXNsYW5kLE5GLE5GSyw1NzQNCk5vcnRoIE1hY2Vkb25pYSxNSyxNS0QsODA3DQpOb3J0aGVybiBNYXJpYW5hIElzbGFuZHMsTVAsTU5QLDU4MA0KTm9yd2F5LE5PLE5PUiw1NzgNCk9tYW4sT00sT01OLDUxMg0KUGFraXN0YW4sUEssUEFLLDU4Ng0KUGFsYXUsUFcsUExXLDU4NQ0KIlBhbGVzdGluZSwgU3RhdGUgb2YiLFBTLFBTRSwyNzUNClBhbmFtYSxQQSxQQU4sNTkxDQpQYXB1YSBOZXcgR3VpbmVhLFBHLFBORyw1OTgNClBhcmFndWF5LFBZLFBSWSw2MDANClBlcnUsUEUsUEVSLDYwNA0KUGhpbGlwcGluZXMsUEgsUEhMLDYwOA0KUGl0Y2Fpcm4sUE4sUENOLDYxMg0KUG9sYW5kLFBMLFBPTCw2MTYNClBvcnR1Z2FsLFBULFBSVCw2MjANClB1ZXJ0byBSaWNvLFBSLFBSSSw2MzANClFhdGFyLFFBLFFBVCw2MzQNClLDqXVuaW9uLFJFLFJFVSw2MzgNClJvbWFuaWEsUk8sUk9VLDY0Mg0KUnVzc2lhbiBGZWRlcmF0aW9uLFJVLFJVUyw2NDMNClJ3YW5kYSxSVyxSV0EsNjQ2DQpTYWludCBCYXJ0aMOpbGVteSxCTCxCTE0sNjUyDQoiU2FpbnQgSGVsZW5hLCBBc2NlbnNpb24gYW5kIFRyaXN0YW4gZGEgQ3VuaGEiLFNILFNITiw2NTQNClNhaW50IEtpdHRzIGFuZCBOZXZpcyxLTixLTkEsNjU5DQpTYWludCBMdWNpYSxMQyxMQ0EsNjYyDQpTYWludCBNYXJ0aW4gKEZyZW5jaCBwYXJ0KSxNRixNQUYsNjYzDQpTYWludCBQaWVycmUgYW5kIE1pcXVlbG9uLFBNLFNQTSw2NjYNClNhaW50IFZpbmNlbnQgYW5kIHRoZSBHcmVuYWRpbmVzLFZDLFZDVCw2NzANClNhbW9hLFdTLFdTTSw4ODINClNhbiBNYXJpbm8sU00sU01SLDY3NA0KU2FvIFRvbWUgYW5kIFByaW5jaXBlLFNULFNUUCw2NzgNClNhdWRpIEFyYWJpYSxTQSxTQVUsNjgyDQpTZW5lZ2FsLFNOLFNFTiw2ODYNClNlcmJpYSxSUyxTUkIsNjg4DQpTZXljaGVsbGVzLFNDLFNZQyw2OTANClNpZXJyYSBMZW9uZSxTTCxTTEUsNjk0DQpTaW5nYXBvcmUsU0csU0dQLDcwMg0KU2ludCBNYWFydGVuIChEdXRjaCBwYXJ0KSxTWCxTWE0sNTM0DQpTbG92YWtpYSxTSyxTVkssNzAzDQpTbG92ZW5pYSxTSSxTVk4sNzA1DQpTb2xvbW9uIElzbGFuZHMsU0IsU0xCLDkwDQpTb21hbGlhLFNPLFNPTSw3MDYNClNvdXRoIEFmcmljYSxaQSxaQUYsNzEwDQpTb3V0aCBHZW9yZ2lhIGFuZCB0aGUgU291dGggU2FuZHdpY2ggSXNsYW5kcyxHUyxTR1MsMjM5DQpTb3V0aCBTdWRhbixTUyxTU0QsNzI4DQpTcGFpbixFUyxFU1AsNzI0DQpTcmkgTGFua2EsTEssTEtBLDE0NA0KU3VkYW4sU0QsU0ROLDcyOQ0KU3VyaW5hbWUsU1IsU1VSLDc0MA0KU3ZhbGJhcmQgYW5kIEphbiBNYXllbixTSixTSk0sNzQ0DQpTd2VkZW4sU0UsU1dFLDc1Mg0KU3dpdHplcmxhbmQsQ0gsQ0hFLDc1Ng0KU3lyaWFuIEFyYWIgUmVwdWJsaWMsU1ksU1lSLDc2MA0KIlRhaXdhbiwgUHJvdmluY2Ugb2YgQ2hpbmEiLFRXLFRXTiwxNTgNClRhamlraXN0YW4sVEosVEpLLDc2Mg0KIlRhbnphbmlhLCBVbml0ZWQgUmVwdWJsaWMgb2YiLFRaLFRaQSw4MzQNClRoYWlsYW5kLFRILFRIQSw3NjQNClRpbW9yLUxlc3RlLFRMLFRMUyw2MjYNClRvZ28sVEcsVEdPLDc2OA0KVG9rZWxhdSxUSyxUS0wsNzcyDQpUb25nYSxUTyxUT04sNzc2DQpUcmluaWRhZCBhbmQgVG9iYWdvLFRULFRUTyw3ODANClR1bmlzaWEsVE4sVFVOLDc4OA0KVHVya2V5LFRSLFRVUiw3OTINClR1cmttZW5pc3RhbixUTSxUS00sNzk1DQpUdXJrcyBhbmQgQ2FpY29zIElzbGFuZHMsVEMsVENBLDc5Ng0KVHV2YWx1LFRWLFRVViw3OTgNClVnYW5kYSxVRyxVR0EsODAwDQpVa3JhaW5lLFVBLFVLUiw4MDQNClVuaXRlZCBBcmFiIEVtaXJhdGVzLEFFLEFSRSw3ODQNClVuaXRlZCBLaW5nZG9tIG9mIEdyZWF0IEJyaXRhaW4gYW5kIE5vcnRoZXJuIElyZWxhbmQsR0IsR0JSLDgyNg0KVW5pdGVkIFN0YXRlcyBvZiBBbWVyaWNhLFVTLFVTQSw4NDANClVuaXRlZCBTdGF0ZXMgTWlub3IgT3V0bHlpbmcgSXNsYW5kcyxVTSxVTUksNTgxDQpVcnVndWF5LFVZLFVSWSw4NTgNClV6YmVraXN0YW4sVVosVVpCLDg2MA0KVmFudWF0dSxWVSxWVVQsNTQ4DQpWZW5lenVlbGEgKEJvbGl2YXJpYW4gUmVwdWJsaWMgb2YpLFZFLFZFTiw4NjINClZpZXQgTmFtLFZOLFZOTSw3MDQNClZpcmdpbiBJc2xhbmRzIChCcml0aXNoKSxWRyxWR0IsOTINClZpcmdpbiBJc2xhbmRzIChVLlMuKSxWSSxWSVIsODUwDQpXYWxsaXMgYW5kIEZ1dHVuYSxXRixXTEYsODc2DQpXZXN0ZXJuIFNhaGFyYSxFSCxFU0gsNzMyDQpZZW1lbixZRSxZRU0sODg3DQpaYW1iaWEsWk0sWk1CLDg5NA0KWmltYmFid2UsWlcsWldFLDcxNg0K    </byte>
+    <null name="description"/>
+    <value name="columnDelimiter">,</value>
+    <value name="releaseCharacter">"</value>
+    <array name="columnNames" type="value" depth="1">
+      <value>name</value>
+      <value>alpha-2</value>
+      <value>alpha-3</value>
+      <value>country-code</value>
+    </array>
+    <value name="encodingType">IBM437</value>
+  </record>
+</Values>
